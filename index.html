@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Journey & Hobbies</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            background: linear-gradient(to bottom, #f15b2a, #f89d5c, #fbc365);
+            min-height: 100vh;
+            color: #ffffff;
+        }
+
+        .glass-card {
+            background: linear-gradient(
+                135deg,
+                rgba(255,255,255,0.30),
+                rgba(255,255,255,0.10)
+            );
+            backdrop-filter: blur(18px);
+            border: 1px solid rgba(255,255,255,0.25);
+            box-shadow: 0 30px 70px rgba(0,0,0,0.35);
+            transition: all 0.4s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 45px 90px rgba(0,0,0,0.45);
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #fef08a;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body class="pb-20">
+
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-auto">
+        <div class="glass-card px-8 py-3 rounded-full flex gap-6 items-center border border-white/40">
+            <a href="#intro" class="nav-link text-white no-underline font-semibold hover:text-yellow-200">About Me</a>
+            <div class="h-4 w-[1px] bg-white/30"></div>
+            <a href="#journey" class="nav-link text-white no-underline font-semibold hover:text-yellow-200">My Journey</a>
+            <div class="h-4 w-[1px] bg-white/30"></div>
+            <a href="#hobbies" class="nav-link text-white no-underline font-semibold hover:text-yellow-200">Hobbies</a>
+        </div>
+    </nav>
+
+    <section id="intro" class="pt-40 pb-10">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="flex flex-col md:flex-row items-center gap-12 glass-card p-10 rounded-[2.5rem]">
+                
+                <div class="w-full md:w-3/5 text-center md:text-left order-2 md:order-1">
+                    <span class="bg-white/20 text-yellow-100 px-4 py-1 rounded-full text-sm font-semibold tracking-widest uppercase">
+                        Welcome to my world
+                    </span>
+                    <h2 class="text-5xl md:text-6xl font-bold mt-4 mb-6 leading-tight drop-shadow-lg">
+                        Hi, I'm <span class="text-yellow-200">Phattaradanai, Patter</span>
+                    </h2>
+                    <p class="text-xl text-white/90 leading-relaxed font-light">
+                        I’m from Phon Thong District in Roi Et
+                        but I’m actually originally from Northern Thailand
+                        I was born in Phrae! 
+                        You want to get to know me better? Come check out my website!
+                    </p>
+                    <div class="mt-8 flex gap-4 justify-center md:justify-start">
+                        <a href="#journey" class="bg-yellow-200 text-orange-700 px-8 py-3 rounded-full font-bold hover:scale-105 transition-transform shadow-lg no-underline">
+                            Explore Journey
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-2/5 flex justify-center order-1 md:order-2">
+                    <div class="relative">
+                        <div class="absolute -inset-2 bg-white/30 rounded-full blur-md"></div>
+                        <img src="images/636.jpg" alt="Profile" 
+                             class="relative w-64 h-64 md:w-80 md:h-80 object-cover rounded-full border-4 border-white shadow-2xl transition duration-500 hover:scale-105">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <header id="journey" class="text-center py-24">
+        <h1 class="text-6xl md:text-7xl font-extrabold uppercase tracking-widest
+        bg-gradient-to-r from-yellow-200 via-white to-yellow-300
+        bg-clip-text text-transparent drop-shadow-2xl">
+            My Journey
+        </h1>
+        <div class="h-1 w-32 bg-gradient-to-r from-transparent via-white to-transparent mx-auto mt-6 rounded-full"></div>
+    </header>
+
+    <div class="container mx-auto px-4 max-w-5xl">
+        <div class="space-y-20">
+            <div class="flex flex-col md:flex-row items-center gap-10 glass-card p-8 rounded-3xl">
+                <img src="images/broro.jpg" class="rounded-2xl shadow-lg w-full md:w-1/2 h-72 object-cover transition duration-700 hover:scale-105">
+                <div class="w-full md:w-1/2">
+                    <h3 class="text-3xl font-semibold mb-4 text-yellow-200">Primary School</h3>
+                    <p class="text-lg leading-relaxed text-white/90">
+                        This was the period when I started studying at the district boarding school. 
+                        It was a time when I was adjusting to relocating from the Northern region to the Northeastern region.
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row-reverse items-center gap-10 glass-card p-8 rounded-3xl">
+                <img src="images/Mattayom.jpg" class="rounded-2xl shadow-lg w-full md:w-1/2 h-72 object-cover transition duration-700 hover:scale-105">
+                <div class="w-full md:w-1/2">
+                    <h3 class="text-3xl font-semibold mb-4 text-yellow-200">Lower Secondary School</h3>
+                    <p class="text-lg leading-relaxed text-white/90">
+                        This is me during my secondary school years. I entered through the entrance exam 
+                        and ranked 118th out of more than 600 applicants — HAHAHA.
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center gap-10 glass-card p-8 rounded-3xl">
+                <img src="images/brobrobro.jpg" class="rounded-2xl shadow-lg w-full md:w-1/2 h-72 object-cover transition duration-700 hover:scale-105">
+                <div class="w-full md:w-1/2">
+                    <h3 class="text-3xl font-semibold mb-4 text-yellow-200">Vocational Certificate Studies</h3>
+                    <p class="text-lg leading-relaxed text-white/90">
+                        This was the happiest time of my life. I met friends who shared an energetic, adventurous life with me. 
+                        I also graduated with honors.
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row-reverse items-center gap-10 glass-card p-8 rounded-3xl">
+                <img src="images/me.jpg" class="rounded-2xl shadow-lg w-full md:w-1/2 h-72 object-cover transition duration-700 hover:scale-105">
+                <div class="w-full md:w-1/2">
+                    <h3 class="text-3xl font-semibold mb-4 text-yellow-200">Higher Vocational Certificate</h3>
+                    <p class="text-lg leading-relaxed text-white/90">
+                        This was a transitional period when I moved to the city to study independently. 
+                        It taught me a lot and helped me understand myself better.
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center gap-10 glass-card p-8 rounded-3xl">
+                <img src="images/mee.jpg" class="rounded-2xl shadow-lg w-full md:w-1/2 h-72 object-cover transition duration-700 hover:scale-105">
+                <div class="w-full md:w-1/2">
+                    <h3 class="text-3xl font-semibold mb-4 text-yellow-200">University</h3>
+                    <p class="text-lg leading-relaxed text-white/90">
+                        This is me at present. University life is not easy, but I will keep fighting. 
+                        I am very proud of myself for coming this far.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="my-32 flex justify-center">
+            <div class="h-1 w-48 bg-gradient-to-r from-transparent via-white to-transparent rounded-full"></div>
+        </div>
+
+        <section id="hobbies">
+            <h2 class="text-5xl font-bold text-center mb-20 drop-shadow-md">Hobbies</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-14">
+                <div class="text-center">
+                    <div class="overflow-hidden rounded-3xl mb-6 shadow-2xl border-4 border-white/30">
+                        <img src="images/shef.png" class="w-full h-80 object-cover transition duration-700 hover:scale-110">
+                    </div>
+                    <div class="glass-card p-6 rounded-3xl">
+                        <h4 class="text-2xl font-bold text-yellow-200">Cooking</h4>
+                        <p class="text-white/90 mt-4 leading-relaxed">
+                            I love cooking because my father often cooked meals for me. I dream of becoming a chef one day.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="overflow-hidden rounded-3xl mb-6 shadow-2xl border-4 border-white/30">
+                        <img src="images/Gtar.png" class="w-full h-80 object-cover transition duration-700 hover:scale-110">
+                    </div>
+                    <div class="glass-card p-6 rounded-3xl">
+                        <h4 class="text-2xl font-bold text-yellow-200">Guitar & Music</h4>
+                        <p class="text-white/90 mt-4 leading-relaxed">
+                            I enjoy playing the guitar and singing. I have been practicing for one year and I continue improving every day.
+                        </p>  
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="text-center mt-32 py-6 text-white/60 text-sm">
+        <p class="tracking-widest uppercase">
+            © 2024 • My Journey • Crafted with Passion
+        </p>
+    </footer>
+
+</body>
+</html>
